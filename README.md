@@ -109,9 +109,9 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-faq-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/h-faq-light.svg" /><img src="./assets/h-faq-dark.svg" width="100%" alt="Good to know: questions" /></picture></p>
 
 <details>
-<summary><b>Is it really free?</b></summary>
+<summary><b>Why does a song stop after a short preview?</b></summary>
 <br />
-Yes. There are no ads, no subscription and nothing to unlock. If you want to support it, there's <a href="https://ko-fi.com/drewk312">Ko-fi</a>, but you never have to.
+Songs play a short preview first. Full playback is unlocked for life by a tip of $1 or more on <a href="https://ko-fi.com/drewk312">Ko-fi</a>, because the servers cost money every month. There are no ads and no subscription. If it stops and you already tipped, sign in with the email you tipped with, or message me on <a href="https://discord.gg/vN6ztK6m6g">Discord</a> and I will sort it out.
 </details>
 
 <details>
